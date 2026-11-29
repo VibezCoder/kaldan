@@ -1,0 +1,14 @@
+<svg width="200" height="48" viewBox="0 0 200 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="kaldanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E3A36"/>
+      <stop offset="100%" stop-color="#2D5A4D"/>
+    </linearGradient>
+  </defs>
+  <!-- Palace arch mark -->
+  <path d="M20 44 Q 28 18 36 44 Q 44 18 52 44 Q 60 18 68 44" fill="none" stroke="url(#kaldanGrad)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="44" cy="34" r="4" fill="#C89B3C"/>
+  <!-- Wordmark -->
+  <text x="78" y="32" font-family="Playfair Display, serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="url(#kaldanGrad)">Kaldan</text>
+  <text x="78" y="44" font-family="Plus Jakarta Sans, sans-serif" font-size="10" letter-spacing="0.12em" fill="#4A6572">Samudhra Palace Resort · Mahabalipuram</text>
+</svg>
