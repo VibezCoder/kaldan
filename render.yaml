@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: kaldan-samudhra
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: node server.mjs
+    envVars:
+      - key: NODE_VERSION
+        value: 22.20.0
