@@ -29,4 +29,6 @@ npm test
 
 The generator currently outputs 74 pages. Text is visible without animation. Reduced motion removes the scroll expansion and automatic film playback. The mobile accommodation rail uses native scrolling rather than a pinned desktop-only interaction.
 
-See the parent README for packaging, browser verification, deployment environment variables and remaining hotel approval/integration requirements. Historical benchmark numbers do not describe this rebuilt edition.
+## Deployment
+
+The Render service (`kaldan-samudhra`) runs `npm ci && npm run build` and serves the output with `node server.mjs` on Node 22+. Server environment: `HOST=0.0.0.0`, the platform `PORT`, and `PUBLIC_ORIGIN` set to the exact public HTTPS origin (no trailing slash). Real enquiry delivery additionally needs `RESEND_API_KEY` and `ENQUIRY_FROM` as hosting secrets; without them the endpoint falls back to enquiry drafts/downloads. Historical benchmark numbers do not describe this rebuilt edition.
