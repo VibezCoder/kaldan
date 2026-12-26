@@ -67,7 +67,7 @@ All checks were made on 26 December 2026 in Chrome on one computer, with the pho
 | Holds still while loading: the home page scored 0 on phone and 0.02 on desktop for layout shift | The page stays still. Measured on a local copy on 26 December, so not directly comparable with a live server |
 | A pause control for the film, and less motion for guests who have asked their device for it | Comfort and accessibility |
 
-**Limits of the concept.** It does not take bookings or payments. It has no date fields on the first screen, so guests choose dates on your booking service. Its text was taken from your public website, including the summer offers, which it marks as needing confirmation. Its room photographs show the palace collection and are not confirmed views of each category. Your team would need to check all of this before any real use.
+**Limits of the concept.** It does not take bookings or payments. It has no date fields on the first screen, so guests choose dates on your booking service. Its text was taken from your public website, and its offers are marked as needing confirmation; the two summer offers are no longer on its offers list. Its room photographs show the palace collection and are not confirmed views of each category. Your team would need to check all of this before any real use.
 
 ## 6. First five fixes, in order
 
